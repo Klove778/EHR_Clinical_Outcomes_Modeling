@@ -1,0 +1,49 @@
+version: 2
+
+models:
+  - name: stg_qids_observations
+    description: One row per current QIDS-SR16 or QIDS-C16 Observation, including invalid results.
+    columns:
+      - name: observation_id
+        description: Source Observation identifier.
+        data_tests:
+          - unique
+          - not_null
+
+      - name: patient_id
+        description: Patient identified by the Observation subject.
+        data_tests:
+          - not_null
+
+      - name: encounter_id
+        description: Encounter referenced by the Observation, if supplied.
+
+      - name: form_name
+        description: Instrument name using the same labels as qids_scores.
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['QIDS-SR16 (Self-Report)', 'QIDS-C16 (Clinician-Rated)']
+
+      - name: form_date
+        description: Clinical assessment timestamp from effective_at.
+
+      - name: form_score
+        description: Integer total recorded on the Observation, including null or out-of-range values.
+
+      - name: derived_from
+        description: Original array of FHIR references, including any QuestionnaireResponse references.
+
+      - name: status
+        description: Source Observation status.
+
+      - name: is_valid
+        description: >-
+          Y for final, amended, or corrected Observations with a non-null integer
+          score from 0 through 27 inclusive. N otherwise.
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['Y', 'N']

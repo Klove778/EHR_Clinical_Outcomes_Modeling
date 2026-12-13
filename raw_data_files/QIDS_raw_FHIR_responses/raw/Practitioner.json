@@ -1,0 +1,21 @@
+{
+  "resourceType": "Practitioner",
+  "id": 100002,
+  "meta": {
+    "tag": [
+      {
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+        "code": "HTEST",
+        "display": "test health data"
+      }
+    ],
+    "versionId": "f7231acc-3cec-407d-902b-049ef05b03f9",
+    "lastUpdated": "2026-12-12T15:28:44.019Z"
+  },
+  "active": true,
+  "name": [
+    {
+      "text": "QIDS demonstration clinician"
+    }
+  ]
+}

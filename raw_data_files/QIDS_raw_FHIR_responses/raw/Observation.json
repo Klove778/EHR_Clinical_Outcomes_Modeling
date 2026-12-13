@@ -1,0 +1,1071 @@
+{
+  "resourceType": "Bundle",
+  "type": "searchset",
+  "entry": [
+    {
+      "search": {
+        "mode": "match"
+      },
+      "resource": {
+        "resourceType": "Observation",
+        "id": 100015,
+        "meta": {
+          "tag": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+              "code": "HTEST",
+              "display": "test health data"
+            },
+            {
+              "system": "https://example.org/fhir/CodeSystem/qids-demo-source",
+              "code": "published-vignette"
+            }
+          ],
+          "versionId": "4ef3ac0f-0025-4c0d-8260-fea282f4945b",
+          "lastUpdated": "2026-12-12T15:28:44.019Z"
+        },
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "survey",
+                "display": "Survey"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "https://example.org/fhir/CodeSystem/qids-demo-instruments",
+              "code": "qids-sr16-total",
+              "display": "QIDS-SR16 total score"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/100001"
+        },
+        "encounter": {
+          "reference": "Encounter/100009"
+        },
+        "effectiveDateTime": "2025-01-06T14:05:00Z",
+        "performer": [
+          {
+            "reference": "Patient/100001"
+          }
+        ],
+        "valueInteger": 6,
+        "note": [
+          {
+            "text": "Total reproduced from the published Crismon teaching vignette. https://doi.org/10.12788/cp.0195"
+          }
+        ]
+      },
+      "fullUrl": "http://127.0.0.1:39123/fhir/R4/Observation/100015"
+    },
+    {
+      "search": {
+        "mode": "match"
+      },
+      "resource": {
+        "resourceType": "Observation",
+        "id": 100016,
+        "meta": {
+          "tag": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+              "code": "HTEST",
+              "display": "test health data"
+            },
+            {
+              "system": "https://example.org/fhir/CodeSystem/qids-demo-source",
+              "code": "published-vignette"
+            }
+          ],
+          "versionId": "9295ec1d-754c-41ef-a6c5-fb6e0ee47f41",
+          "lastUpdated": "2026-12-12T15:28:44.019Z"
+        },
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "survey",
+                "display": "Survey"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "https://example.org/fhir/CodeSystem/qids-demo-instruments",
+              "code": "qids-sr16-total",
+              "display": "QIDS-SR16 total score"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/100001"
+        },
+        "encounter": {
+          "reference": "Encounter/100010"
+        },
+        "effectiveDateTime": "2025-02-17T14:05:00Z",
+        "performer": [
+          {
+            "reference": "Patient/100001"
+          }
+        ],
+        "valueInteger": 4,
+        "note": [
+          {
+            "text": "Total reproduced from the published Crismon teaching vignette. https://doi.org/10.12788/cp.0195"
+          }
+        ]
+      },
+      "fullUrl": "http://127.0.0.1:39123/fhir/R4/Observation/100016"
+    },
+    {
+      "search": {
+        "mode": "match"
+      },
+      "resource": {
+        "resourceType": "Observation",
+        "id": 100017,
+        "meta": {
+          "tag": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+              "code": "HTEST",
+              "display": "test health data"
+            },
+            {
+              "system": "https://example.org/fhir/CodeSystem/qids-demo-source",
+              "code": "published-vignette"
+            }
+          ],
+          "versionId": "ab33662c-b758-4a87-9b93-be15e795d2dd",
+          "lastUpdated": "2026-12-12T15:28:44.019Z"
+        },
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "survey",
+                "display": "Survey"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "https://example.org/fhir/CodeSystem/qids-demo-instruments",
+              "code": "qids-c16-total",
+              "display": "QIDS-C16 total score"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/100001"
+        },
+        "encounter": {
+          "reference": "Encounter/100010"
+        },
+        "effectiveDateTime": "2025-02-17T14:25:00Z",
+        "performer": [
+          {
+            "reference": "Practitioner/100002"
+          }
+        ],
+        "valueInteger": 3,
+        "note": [
+          {
+            "text": "Total reproduced from the published Crismon teaching vignette. https://doi.org/10.12788/cp.0195"
+          }
+        ]
+      },
+      "fullUrl": "http://127.0.0.1:39123/fhir/R4/Observation/100017"
+    },
+    {
+      "search": {
+        "mode": "match"
+      },
+      "resource": {
+        "resourceType": "Observation",
+        "id": 100018,
+        "meta": {
+          "tag": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+              "code": "HTEST",
+              "display": "test health data"
+            },
+            {
+              "system": "https://example.org/fhir/CodeSystem/qids-demo-source",
+              "code": "simulated"
+            }
+          ],
+          "versionId": "fa4d0a59-d0fe-4d28-9e29-2d4784f687ff",
+          "lastUpdated": "2026-12-12T15:28:44.019Z"
+        },
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "survey",
+                "display": "Survey"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "https://example.org/fhir/CodeSystem/qids-demo-instruments",
+              "code": "qids-sr16-total",
+              "display": "QIDS-SR16 total score"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/100001"
+        },
+        "encounter": {
+          "reference": "Encounter/100011"
+        },
+        "effectiveDateTime": "2025-03-17T14:05:00Z",
+        "performer": [
+          {
+            "reference": "Patient/100001"
+          }
+        ],
+        "valueInteger": 9,
+        "note": [
+          {
+            "text": "Fictional total created for this EHR exercise."
+          }
+        ],
+        "derivedFrom": [
+          {
+            "reference": "QuestionnaireResponse/100026"
+          }
+        ]
+      },
+      "fullUrl": "http://127.0.0.1:39123/fhir/R4/Observation/100018"
+    },
+    {
+      "search": {
+        "mode": "match"
+      },
+      "resource": {
+        "resourceType": "Observation",
+        "id": 100019,
+        "meta": {
+          "tag": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+              "code": "HTEST",
+              "display": "test health data"
+            },
+            {
+              "system": "https://example.org/fhir/CodeSystem/qids-demo-source",
+              "code": "simulated"
+            }
+          ],
+          "versionId": "87055fe7-c170-4937-975e-3e6cef3f554d",
+          "lastUpdated": "2026-12-12T15:28:44.019Z"
+        },
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "survey",
+                "display": "Survey"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "https://example.org/fhir/CodeSystem/qids-demo-instruments",
+              "code": "qids-c16-total",
+              "display": "QIDS-C16 total score"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/100001"
+        },
+        "encounter": {
+          "reference": "Encounter/100011"
+        },
+        "effectiveDateTime": "2025-03-17T14:25:00Z",
+        "performer": [
+          {
+            "reference": "Practitioner/100002"
+          }
+        ],
+        "valueInteger": 5,
+        "note": [
+          {
+            "text": "Fictional total created for this EHR exercise."
+          }
+        ],
+        "derivedFrom": [
+          {
+            "reference": "QuestionnaireResponse/100027"
+          }
+        ]
+      },
+      "fullUrl": "http://127.0.0.1:39123/fhir/R4/Observation/100019"
+    },
+    {
+      "search": {
+        "mode": "match"
+      },
+      "resource": {
+        "resourceType": "Observation",
+        "id": 100020,
+        "meta": {
+          "tag": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+              "code": "HTEST",
+              "display": "test health data"
+            },
+            {
+              "system": "https://example.org/fhir/CodeSystem/qids-demo-source",
+              "code": "simulated"
+            }
+          ],
+          "versionId": "38467543-5bc6-4506-9234-860e2e71029f",
+          "lastUpdated": "2026-12-12T15:28:44.019Z"
+        },
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "survey",
+                "display": "Survey"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "https://example.org/fhir/CodeSystem/qids-demo-instruments",
+              "code": "qids-sr16-total",
+              "display": "QIDS-SR16 total score"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/100001"
+        },
+        "encounter": {
+          "reference": "Encounter/100012"
+        },
+        "effectiveDateTime": "2025-04-14T14:05:00Z",
+        "performer": [
+          {
+            "reference": "Patient/100001"
+          }
+        ],
+        "valueInteger": 7,
+        "note": [
+          {
+            "text": "Fictional total created for this EHR exercise."
+          }
+        ],
+        "derivedFrom": [
+          {
+            "reference": "QuestionnaireResponse/100028"
+          }
+        ]
+      },
+      "fullUrl": "http://127.0.0.1:39123/fhir/R4/Observation/100020"
+    },
+    {
+      "search": {
+        "mode": "match"
+      },
+      "resource": {
+        "resourceType": "Observation",
+        "id": 100021,
+        "meta": {
+          "tag": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+              "code": "HTEST",
+              "display": "test health data"
+            },
+            {
+              "system": "https://example.org/fhir/CodeSystem/qids-demo-source",
+              "code": "simulated"
+            }
+          ],
+          "versionId": "a5ec6a98-8165-4422-8841-1715988067ef",
+          "lastUpdated": "2026-12-12T15:28:44.019Z"
+        },
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "survey",
+                "display": "Survey"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "https://example.org/fhir/CodeSystem/qids-demo-instruments",
+              "code": "qids-c16-total",
+              "display": "QIDS-C16 total score"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/100001"
+        },
+        "encounter": {
+          "reference": "Encounter/100012"
+        },
+        "effectiveDateTime": "2025-04-14T14:25:00Z",
+        "performer": [
+          {
+            "reference": "Practitioner/100002"
+          }
+        ],
+        "valueInteger": 8,
+        "note": [
+          {
+            "text": "Fictional total created for this EHR exercise."
+          }
+        ],
+        "derivedFrom": [
+          {
+            "reference": "QuestionnaireResponse/100029"
+          }
+        ]
+      },
+      "fullUrl": "http://127.0.0.1:39123/fhir/R4/Observation/100021"
+    },
+    {
+      "search": {
+        "mode": "match"
+      },
+      "resource": {
+        "resourceType": "Observation",
+        "id": 100022,
+        "meta": {
+          "tag": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+              "code": "HTEST",
+              "display": "test health data"
+            },
+            {
+              "system": "https://example.org/fhir/CodeSystem/qids-demo-source",
+              "code": "simulated"
+            }
+          ],
+          "versionId": "ef419599-c84c-4534-a3d1-2c3f7198c2ae",
+          "lastUpdated": "2026-12-12T15:28:44.019Z"
+        },
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "survey",
+                "display": "Survey"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "https://example.org/fhir/CodeSystem/qids-demo-instruments",
+              "code": "qids-sr16-total",
+              "display": "QIDS-SR16 total score"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/100001"
+        },
+        "encounter": {
+          "reference": "Encounter/100013"
+        },
+        "effectiveDateTime": "2025-05-12T14:05:00Z",
+        "performer": [
+          {
+            "reference": "Patient/100001"
+          }
+        ],
+        "valueInteger": 5,
+        "note": [
+          {
+            "text": "Fictional total created for this EHR exercise."
+          }
+        ],
+        "derivedFrom": [
+          {
+            "reference": "QuestionnaireResponse/100030"
+          }
+        ]
+      },
+      "fullUrl": "http://127.0.0.1:39123/fhir/R4/Observation/100022"
+    },
+    {
+      "search": {
+        "mode": "match"
+      },
+      "resource": {
+        "resourceType": "Observation",
+        "id": 100023,
+        "meta": {
+          "tag": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+              "code": "HTEST",
+              "display": "test health data"
+            },
+            {
+              "system": "https://example.org/fhir/CodeSystem/qids-demo-source",
+              "code": "simulated"
+            }
+          ],
+          "versionId": "1caa2572-9124-4264-9666-5d876ab0d2ec",
+          "lastUpdated": "2026-12-12T15:28:44.019Z"
+        },
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "survey",
+                "display": "Survey"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "https://example.org/fhir/CodeSystem/qids-demo-instruments",
+              "code": "qids-c16-total",
+              "display": "QIDS-C16 total score"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/100001"
+        },
+        "encounter": {
+          "reference": "Encounter/100013"
+        },
+        "effectiveDateTime": "2025-05-12T14:25:00Z",
+        "performer": [
+          {
+            "reference": "Practitioner/100002"
+          }
+        ],
+        "valueInteger": 5,
+        "note": [
+          {
+            "text": "Fictional total created for this EHR exercise."
+          }
+        ],
+        "derivedFrom": [
+          {
+            "reference": "QuestionnaireResponse/100031"
+          }
+        ]
+      },
+      "fullUrl": "http://127.0.0.1:39123/fhir/R4/Observation/100023"
+    },
+    {
+      "search": {
+        "mode": "match"
+      },
+      "resource": {
+        "resourceType": "Observation",
+        "id": "101201",
+        "meta": {
+          "source": "https://example.org/fhir/qids-demo/patient-portal",
+          "versionId": "1",
+          "lastUpdated": "2025-09-08T14:06:00Z",
+          "tag": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+              "code": "HTEST",
+              "display": "test health data"
+            },
+            {
+              "system": "https://example.org/fhir/CodeSystem/qids-demo-source",
+              "code": "synthetic-follow-up"
+            }
+          ]
+        },
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "survey",
+                "display": "Survey"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "https://example.org/fhir/CodeSystem/qids-demo-instruments",
+              "code": "qids-sr16-total",
+              "display": "QIDS-SR16 total score"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/100001"
+        },
+        "effectiveDateTime": "2025-09-08T14:02:00Z",
+        "issued": "2025-09-08T14:05:00Z",
+        "performer": [
+          {
+            "reference": "Patient/100001"
+          }
+        ],
+        "valueInteger": 8,
+        "derivedFrom": [
+          {
+            "reference": "QuestionnaireResponse/101101"
+          }
+        ],
+        "encounter": {
+          "reference": "Encounter/101005"
+        }
+      },
+      "fullUrl": "http://127.0.0.1:39123/fhir/R4/Observation/101201"
+    },
+    {
+      "search": {
+        "mode": "match"
+      },
+      "resource": {
+        "resourceType": "Observation",
+        "id": "101202",
+        "meta": {
+          "source": "https://example.org/fhir/qids-demo/ehr",
+          "versionId": "1",
+          "lastUpdated": "2025-06-09T15:18:13Z",
+          "tag": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+              "code": "HTEST",
+              "display": "test health data"
+            },
+            {
+              "system": "https://example.org/fhir/CodeSystem/qids-demo-source",
+              "code": "synthetic-follow-up"
+            }
+          ]
+        },
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "survey",
+                "display": "Survey"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "https://example.org/fhir/CodeSystem/qids-demo-instruments",
+              "code": "qids-sr16-total",
+              "display": "QIDS-SR16 total score"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/100001"
+        },
+        "effectiveDateTime": "2025-06-09T15:06:00Z",
+        "issued": "2025-06-09T15:17:00Z",
+        "performer": [
+          {
+            "reference": "Patient/100001"
+          }
+        ],
+        "valueInteger": 6,
+        "encounter": {
+          "reference": "Encounter/101001"
+        },
+        "derivedFrom": [
+          {
+            "reference": "QuestionnaireResponse/101102"
+          }
+        ]
+      },
+      "fullUrl": "http://127.0.0.1:39123/fhir/R4/Observation/101202"
+    },
+    {
+      "search": {
+        "mode": "match"
+      },
+      "resource": {
+        "resourceType": "Observation",
+        "id": "101203",
+        "meta": {
+          "source": "https://example.org/fhir/qids-demo/ehr",
+          "versionId": "1",
+          "lastUpdated": "2025-06-09T15:32:00Z",
+          "tag": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+              "code": "HTEST",
+              "display": "test health data"
+            },
+            {
+              "system": "https://example.org/fhir/CodeSystem/qids-demo-source",
+              "code": "synthetic-follow-up"
+            }
+          ]
+        },
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "survey",
+                "display": "Survey"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "https://example.org/fhir/CodeSystem/qids-demo-instruments",
+              "code": "qids-c16-total",
+              "display": "QIDS-C16 total score"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/100001"
+        },
+        "effectiveDateTime": "2025-06-09T15:28:00Z",
+        "issued": "2025-06-09T15:31:00Z",
+        "performer": [
+          {
+            "reference": "Practitioner/100002"
+          }
+        ],
+        "valueInteger": 7,
+        "encounter": {
+          "reference": "Encounter/101001"
+        },
+        "derivedFrom": [
+          {
+            "reference": "QuestionnaireResponse/101103"
+          }
+        ]
+      },
+      "fullUrl": "http://127.0.0.1:39123/fhir/R4/Observation/101203"
+    },
+    {
+      "search": {
+        "mode": "match"
+      },
+      "resource": {
+        "resourceType": "Observation",
+        "id": "101204",
+        "meta": {
+          "source": "https://example.org/fhir/qids-demo/ehr",
+          "versionId": "1",
+          "lastUpdated": "2025-07-07T14:12:00Z",
+          "tag": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+              "code": "HTEST",
+              "display": "test health data"
+            },
+            {
+              "system": "https://example.org/fhir/CodeSystem/qids-demo-source",
+              "code": "synthetic-follow-up"
+            }
+          ]
+        },
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "survey",
+                "display": "Survey"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "https://example.org/fhir/CodeSystem/qids-demo-instruments",
+              "code": "qids-sr16-total",
+              "display": "QIDS-SR16 total score"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/100001"
+        },
+        "effectiveDateTime": "2025-07-07T14:08:00Z",
+        "issued": "2025-07-07T14:11:00Z",
+        "performer": [
+          {
+            "reference": "Patient/100001"
+          }
+        ],
+        "valueInteger": 7,
+        "derivedFrom": [
+          {
+            "reference": "QuestionnaireResponse/101104"
+          }
+        ],
+        "encounter": {
+          "reference": "Encounter/101002"
+        }
+      },
+      "fullUrl": "http://127.0.0.1:39123/fhir/R4/Observation/101204"
+    },
+    {
+      "search": {
+        "mode": "match"
+      },
+      "resource": {
+        "resourceType": "Observation",
+        "id": "101205",
+        "meta": {
+          "source": "https://example.org/fhir/qids-demo/ehr",
+          "versionId": "2",
+          "lastUpdated": "2025-08-06T17:30:19Z",
+          "tag": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+              "code": "HTEST",
+              "display": "test health data"
+            },
+            {
+              "system": "https://example.org/fhir/CodeSystem/qids-demo-source",
+              "code": "synthetic-follow-up"
+            }
+          ]
+        },
+        "status": "amended",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "survey",
+                "display": "Survey"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "https://example.org/fhir/CodeSystem/qids-demo-instruments",
+              "code": "qids-c16-total",
+              "display": "QIDS-C16 total score"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/100001"
+        },
+        "effectiveDateTime": "2025-08-04T14:28:00Z",
+        "issued": "2025-08-06T17:30:00Z",
+        "performer": [
+          {
+            "reference": "Practitioner/100002"
+          }
+        ],
+        "valueInteger": 9,
+        "encounter": {
+          "reference": "Encounter/101004"
+        }
+      },
+      "fullUrl": "http://127.0.0.1:39123/fhir/R4/Observation/101205"
+    },
+    {
+      "search": {
+        "mode": "match"
+      },
+      "resource": {
+        "resourceType": "Observation",
+        "id": "101206",
+        "meta": {
+          "source": "https://example.org/fhir/qids-demo/ehr",
+          "versionId": "1",
+          "lastUpdated": "2025-07-07T14:30:00Z",
+          "tag": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+              "code": "HTEST",
+              "display": "test health data"
+            },
+            {
+              "system": "https://example.org/fhir/CodeSystem/qids-demo-source",
+              "code": "synthetic-follow-up"
+            }
+          ]
+        },
+        "status": "entered-in-error",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "survey",
+                "display": "Survey"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "https://example.org/fhir/CodeSystem/qids-demo-instruments",
+              "code": "qids-c16-total",
+              "display": "QIDS-C16 total score"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/100001"
+        },
+        "effectiveDateTime": "2025-07-07T14:26:00Z",
+        "issued": "2025-07-07T14:29:00Z",
+        "performer": [
+          {
+            "reference": "Practitioner/100002"
+          }
+        ],
+        "valueInteger": 5,
+        "encounter": {
+          "reference": "Encounter/101002"
+        },
+        "derivedFrom": [
+          {
+            "reference": "QuestionnaireResponse/101107"
+          }
+        ]
+      },
+      "fullUrl": "http://127.0.0.1:39123/fhir/R4/Observation/101206"
+    },
+    {
+      "search": {
+        "mode": "match"
+      },
+      "resource": {
+        "resourceType": "Observation",
+        "id": "101207",
+        "meta": {
+          "source": "https://example.org/fhir/qids-demo/ehr",
+          "versionId": "1",
+          "lastUpdated": "2025-09-08T14:29:00Z",
+          "tag": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+              "code": "HTEST",
+              "display": "test health data"
+            },
+            {
+              "system": "https://example.org/fhir/CodeSystem/qids-demo-source",
+              "code": "synthetic-follow-up"
+            }
+          ]
+        },
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "survey",
+                "display": "Survey"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "https://example.org/fhir/CodeSystem/qids-demo-instruments",
+              "code": "qids-c16-total",
+              "display": "QIDS-C16 total score"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/100001"
+        },
+        "effectiveDateTime": "2025-09-08T14:25:00Z",
+        "issued": "2025-09-08T14:28:00Z",
+        "performer": [
+          {
+            "reference": "Practitioner/100002"
+          }
+        ],
+        "valueInteger": 28,
+        "encounter": {
+          "reference": "Encounter/101005"
+        }
+      },
+      "fullUrl": "http://127.0.0.1:39123/fhir/R4/Observation/101207"
+    }
+  ],
+  "total": 16,
+  "link": [
+    {
+      "relation": "self",
+      "url": "http://127.0.0.1:39123/fhir/R4/Observation?patient=100001"
+    }
+  ]
+}

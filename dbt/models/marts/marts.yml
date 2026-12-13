@@ -1,0 +1,10 @@
+version: 2
+
+models:
+  - name: qids_scores
+    description: "One row per scored QIDS assessment."
+    columns:
+      - name: qids_score_id
+        data_tests:
+          - not_null
+          - unique

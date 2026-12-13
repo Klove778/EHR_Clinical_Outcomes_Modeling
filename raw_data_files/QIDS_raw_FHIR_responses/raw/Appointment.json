@@ -1,0 +1,244 @@
+{
+  "resourceType": "Bundle",
+  "type": "searchset",
+  "entry": [
+    {
+      "search": {
+        "mode": "match"
+      },
+      "resource": {
+        "resourceType": "Appointment",
+        "id": 100003,
+        "meta": {
+          "tag": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+              "code": "HTEST",
+              "display": "test health data"
+            }
+          ],
+          "versionId": "85218296-c1fc-4a37-bde4-adf9e2550ca4",
+          "lastUpdated": "2026-12-12T15:28:44.019Z"
+        },
+        "status": "fulfilled",
+        "start": "2025-01-06T14:00:00Z",
+        "end": "2025-01-06T14:40:00Z",
+        "participant": [
+          {
+            "actor": {
+              "reference": "Patient/100001"
+            },
+            "status": "accepted"
+          },
+          {
+            "actor": {
+              "reference": "Practitioner/100002"
+            },
+            "status": "accepted"
+          }
+        ]
+      },
+      "fullUrl": "http://127.0.0.1:39123/fhir/R4/Appointment/100003"
+    },
+    {
+      "search": {
+        "mode": "match"
+      },
+      "resource": {
+        "resourceType": "Appointment",
+        "id": 100004,
+        "meta": {
+          "tag": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+              "code": "HTEST",
+              "display": "test health data"
+            }
+          ],
+          "versionId": "79cd68ae-0606-4c25-a1f8-f426fc6ae31a",
+          "lastUpdated": "2026-12-12T15:28:44.019Z"
+        },
+        "status": "fulfilled",
+        "start": "2025-02-17T14:00:00Z",
+        "end": "2025-02-17T14:40:00Z",
+        "participant": [
+          {
+            "actor": {
+              "reference": "Patient/100001"
+            },
+            "status": "accepted"
+          },
+          {
+            "actor": {
+              "reference": "Practitioner/100002"
+            },
+            "status": "accepted"
+          }
+        ]
+      },
+      "fullUrl": "http://127.0.0.1:39123/fhir/R4/Appointment/100004"
+    },
+    {
+      "search": {
+        "mode": "match"
+      },
+      "resource": {
+        "resourceType": "Appointment",
+        "id": 100005,
+        "meta": {
+          "tag": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+              "code": "HTEST",
+              "display": "test health data"
+            }
+          ],
+          "versionId": "4fb0a4ff-b20b-41c5-9c5d-f60ac551c7b0",
+          "lastUpdated": "2026-12-12T15:28:44.019Z"
+        },
+        "status": "fulfilled",
+        "start": "2025-03-17T14:00:00Z",
+        "end": "2025-03-17T14:40:00Z",
+        "participant": [
+          {
+            "actor": {
+              "reference": "Patient/100001"
+            },
+            "status": "accepted"
+          },
+          {
+            "actor": {
+              "reference": "Practitioner/100002"
+            },
+            "status": "accepted"
+          }
+        ]
+      },
+      "fullUrl": "http://127.0.0.1:39123/fhir/R4/Appointment/100005"
+    },
+    {
+      "search": {
+        "mode": "match"
+      },
+      "resource": {
+        "resourceType": "Appointment",
+        "id": 100006,
+        "meta": {
+          "tag": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+              "code": "HTEST",
+              "display": "test health data"
+            }
+          ],
+          "versionId": "3255a9a5-af23-4693-a509-3f69a295231f",
+          "lastUpdated": "2026-12-12T15:28:44.019Z"
+        },
+        "status": "fulfilled",
+        "start": "2025-04-14T14:00:00Z",
+        "end": "2025-04-14T14:40:00Z",
+        "participant": [
+          {
+            "actor": {
+              "reference": "Patient/100001"
+            },
+            "status": "accepted"
+          },
+          {
+            "actor": {
+              "reference": "Practitioner/100002"
+            },
+            "status": "accepted"
+          }
+        ]
+      },
+      "fullUrl": "http://127.0.0.1:39123/fhir/R4/Appointment/100006"
+    },
+    {
+      "search": {
+        "mode": "match"
+      },
+      "resource": {
+        "resourceType": "Appointment",
+        "id": 100007,
+        "meta": {
+          "tag": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+              "code": "HTEST",
+              "display": "test health data"
+            }
+          ],
+          "versionId": "e84ef7dc-8763-46f1-9f4f-40c67399a42e",
+          "lastUpdated": "2026-12-12T15:28:44.019Z"
+        },
+        "status": "fulfilled",
+        "start": "2025-05-12T14:00:00Z",
+        "end": "2025-05-12T14:40:00Z",
+        "participant": [
+          {
+            "actor": {
+              "reference": "Patient/100001"
+            },
+            "status": "accepted"
+          },
+          {
+            "actor": {
+              "reference": "Practitioner/100002"
+            },
+            "status": "accepted"
+          }
+        ]
+      },
+      "fullUrl": "http://127.0.0.1:39123/fhir/R4/Appointment/100007"
+    },
+    {
+      "search": {
+        "mode": "match"
+      },
+      "resource": {
+        "resourceType": "Appointment",
+        "id": 100008,
+        "meta": {
+          "tag": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+              "code": "HTEST",
+              "display": "test health data"
+            }
+          ],
+          "versionId": "8a5fa3a4-7c47-4bfe-81a5-b9c614e17ec4",
+          "lastUpdated": "2026-12-12T15:28:44.019Z"
+        },
+        "status": "cancelled",
+        "cancelationReason": {
+          "text": "Cancelled in demonstration schedule"
+        },
+        "start": "2025-03-31T14:00:00Z",
+        "end": "2025-03-31T14:40:00Z",
+        "participant": [
+          {
+            "actor": {
+              "reference": "Patient/100001"
+            },
+            "status": "accepted"
+          },
+          {
+            "actor": {
+              "reference": "Practitioner/100002"
+            },
+            "status": "accepted"
+          }
+        ]
+      },
+      "fullUrl": "http://127.0.0.1:39123/fhir/R4/Appointment/100008"
+    }
+  ],
+  "total": 6,
+  "link": [
+    {
+      "relation": "self",
+      "url": "http://127.0.0.1:39123/fhir/R4/Appointment?patient=100001"
+    }
+  ]
+}

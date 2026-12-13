@@ -1,0 +1,4 @@
+psycopg[binary]==3.3.10
+python-dotenv[cli]==1.2.4
+dbt-core==1.12.8
+dbt-postgres==1.11.0

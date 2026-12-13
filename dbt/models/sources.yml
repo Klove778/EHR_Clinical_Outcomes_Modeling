@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: raw_stg
+    schema: raw_stg
+    tables:
+      - name: encounter
+      - name: observation
+      - name: questionnaire_response
+      - name: questionnaire_response_item

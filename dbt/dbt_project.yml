@@ -1,0 +1,22 @@
+name: lifestance_demo
+version: "1.0.0"
+config-version: 2
+
+profile: lifestance_demo
+
+model-paths: ["models"]
+analysis-paths: ["analyses"]
+test-paths: ["tests"]
+seed-paths: ["seeds"]
+macro-paths: ["macros"]
+snapshot-paths: ["snapshots"]
+
+clean-targets:
+  - target
+  - dbt_packages
+
+models:
+  lifestance_demo:
+    +materialized: view
+    marts:
+      +materialized: table

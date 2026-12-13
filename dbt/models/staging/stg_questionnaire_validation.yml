@@ -1,0 +1,30 @@
+version: 2
+
+models:
+  - name: stg_questionnaire_validation
+    description: >
+      One row per questionnaire response. Validates questionnaire
+      completion status and individual response values.
+      Questionnaires with non-completed statuses, null answers,
+      or answers outside the range of 0 to 3 are flagged as invalid.
+
+    columns:
+      - name: id
+        description: Unique questionnaire response identifier.
+        data_tests:
+          - unique
+          - not_null
+
+      - name: status
+        description: Source questionnaire response status.
+        data_tests:
+          - not_null
+
+      - name: is_valid
+        description: >
+          Indicates whether the questionnaire is eligible for
+          QIDS scoring under the implemented validation rules.
+        data_tests:
+          - not_null
+          - accepted_values:
+              values: ['Y', 'N']

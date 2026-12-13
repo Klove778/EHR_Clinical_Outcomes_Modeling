@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+dbt/target/
+dbt/logs/
+dbt/dbt_packages/
+dbt/.user.yml
+
+.idea/
+.venv/
+__pycache__/
+*.py[cod]
