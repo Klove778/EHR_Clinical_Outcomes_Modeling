@@ -2,7 +2,7 @@
 
 **Purpose:**
 
-To familiarize myself with some of the complexities and common pitfalls of building data models for analysis on clinical assessments. 
+To familiarize myself with some of the complexities and common pitfalls of building data models for analysis of clinical assessments. 
   
 **Simulated Request:**
 
@@ -10,7 +10,7 @@ To familiarize myself with some of the complexities and common pitfalls of build
 
 **Approach:**
 
-I used Codex to source and load synthetic EHR data using FHIR standards. I prompted it to purposefully introduce commonly found wrinkles in EHR assessment data that I would have to account for. I used dbt to conduct the data modelling with a local Postgres SQL DB.  
+I used Codex to source and load synthetic EHR data using FHIR standards. I prompted it to purposefully introduce commonly found wrinkles in EHR assessment data that I would have to account for. I used dbt to conduct the data modelling with a local PostgresSQL database.  
 
 Some of the challenges I worked through included:
 
