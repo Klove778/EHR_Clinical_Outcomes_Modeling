@@ -8,3 +8,11 @@ models:
         data_tests:
           - not_null
           - unique
+  - name: encounter_scores
+    description: "One row per encounter, allows for longitudinal analysis comparing a patients CR score to their SR score."
+    columns:
+      - name: encounter_id
+        data_tests:
+          - not_null
+          - unique
+
