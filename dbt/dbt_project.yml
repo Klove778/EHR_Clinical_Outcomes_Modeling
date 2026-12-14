@@ -16,7 +16,7 @@ clean-targets:
   - dbt_packages
 
 models:
-  lifestance_demo:
+  staging:
     +materialized: view
     marts:
       +materialized: table
