@@ -11,7 +11,7 @@ from load_fhir import ITEM_DIR, PIPELINE, RAW_DIR, integer_id, read_resources
 
 def validate(conn):
     conn.execute("SET TRANSACTION READ ONLY")
-    conn.execute("SET LOCAL search_path TO raw_stg")
+    conn.execute("SET LOCAL search_path TO raw")
     encounters = {r["id"]: r for r in conn.execute("SELECT * FROM encounter")}
     current = {r["id"]: r for r in conn.execute("SELECT * FROM observation")}
     history = list(conn.execute("SELECT * FROM observation_history"))

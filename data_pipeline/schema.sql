@@ -1,5 +1,5 @@
-CREATE SCHEMA IF NOT EXISTS raw_stg;
-SET LOCAL search_path TO raw_stg;
+CREATE SCHEMA IF NOT EXISTS raw;
+SET LOCAL search_path TO raw;
 
 CREATE TABLE IF NOT EXISTS patient (
     id integer PRIMARY KEY,

@@ -11,7 +11,7 @@ The scoring model calculates questionnaire totals from item responses. It retain
 
 ## Run locally on Windows
 
-1. Create a dedicated PostgreSQL database named `lifestance_demo`. The loader replaces the contents of its demo tables in `raw_stg` on each refresh.
+1. Create a dedicated PostgreSQL database named `lifestance_demo`. The loader replaces the contents of its demo tables in `raw` on each refresh.
 2. Create a local `.env` in the project root with `PGHOST`, `PGPORT`, `PGDATABASE`, `PGUSER` and `PGPASSWORD`. Use an account that can create schemas and tables.
 3. From the repository root, run the following in PowerShell.
 

@@ -4,7 +4,7 @@ SELECT
 
 questionnaire_response_id
 
-FROM   {{ source('raw_stg', 'questionnaire_response_item') }} AS QRI
+FROM   {{ source('raw', 'questionnaire_response_item') }} AS QRI
 
 WHERE answer_integer IS NULL OR answer_integer NOT BETWEEN 0 AND 3
 
@@ -17,7 +17,7 @@ QR.*
        AND QRI.questionnaire_response_id IS NULL
        THEN 'Y' ELSE 'N' END AS is_valid
 
-FROM   {{ source('raw_stg', 'questionnaire_response') }} AS QR
+FROM   {{ source('raw', 'questionnaire_response') }} AS QR
 
 LEFT JOIN INVALID_QRI QRI
 ON QRI.questionnaire_response_id =  QR.id

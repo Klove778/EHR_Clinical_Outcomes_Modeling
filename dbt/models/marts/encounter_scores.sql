@@ -12,7 +12,7 @@ WITH scores AS (
             THEN QS.form_score
           END) AS c_score
 
-    FROM {{ source('raw_stg', 'encounter') }} AS E
+    FROM {{ source('raw', 'encounter') }} AS E
 
     INNER JOIN {{ ref('qids_scores') }} AS QS
         ON E.id = QS.encounter_id

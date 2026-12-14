@@ -18,6 +18,6 @@ SELECT
         ELSE 'N'
       END AS is_valid
 
-FROM {{ source('raw_stg', 'observation') }} AS O
+FROM {{ source('raw', 'observation') }} AS O
 
 WHERE O.observation_code IN ('qids-sr16-total', 'qids-c16-total')

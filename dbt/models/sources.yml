@@ -1,8 +1,8 @@
 version: 2
 
 sources:
-  - name: raw_stg
-    schema: raw_stg
+  - name: raw
+    schema: raw
     tables:
       - name: encounter
       - name: observation

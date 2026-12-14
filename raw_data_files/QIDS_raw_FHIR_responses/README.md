@@ -12,7 +12,7 @@ The loopback URLs belong to the original Medplum capture. The follow-ups are loc
 .\.venv\Scripts\python.exe data_pipeline/validate_qids.py
 ```
 
-The generator uses seed 20251213 for issue and modification delays. Dates, item patterns and totals are fixed so the intended cases always occur. It replaces entries from the synthetic EHR and portal sources and writes the prior snapshot. The loader refreshes `lifestance_demo.raw_stg` transactionally using the root `.env`. Validation is read-only.
+The generator uses seed 20251213 for issue and modification delays. Dates, item patterns and totals are fixed so the intended cases always occur. It replaces entries from the synthetic EHR and portal sources and writes the prior snapshot. The loader refreshes `lifestance_demo.raw` transactionally using the root `.env`. Validation is read-only.
 
 ## Observation files
 

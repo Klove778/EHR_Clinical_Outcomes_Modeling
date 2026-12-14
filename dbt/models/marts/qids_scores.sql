@@ -18,7 +18,7 @@ WITH domain_groups AS (
             ELSE CAST(QRI.link_id AS integer)
           END AS domain_id
 
-    FROM {{ source('raw_stg', 'questionnaire_response_item') }} AS QRI
+    FROM {{ source('raw', 'questionnaire_response_item') }} AS QRI
 
     INNER JOIN {{ ref('stg_questionnaire_validation') }} AS QR
         ON QR.id = QRI.questionnaire_response_id
