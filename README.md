@@ -10,7 +10,7 @@ To familiarize myself with some of the complexities and common pitfalls of build
 
 **Approach:**
 
-I used Codex to source and load synthetic EHR data using FHIR standards. I prompted it to purposefully introduce commonly found wrinkles in EHR assessment data that I would have to account for. I used dbt to conduct the data modelling with a local PostgresSQL database.  
+I used Codex to source and load synthetic EHR data using FHIR standards. I prompted it to purposefully introduce commonly found wrinkles in EHR assessment data that I would have to account for. I used dbt to conduct the data modelling with a local PostgreSQL database.  
 
 Some of the challenges I worked through included:
 
