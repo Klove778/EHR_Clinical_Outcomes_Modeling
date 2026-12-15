@@ -14,7 +14,7 @@ I used Codex to source and load synthetic EHR data using FHIR standards. I promp
 
 Some of the challenges I worked through included:
 
-  - Incomplete assessments
+  - Assessments that do not have a completed status
   - Combining assessments from disparate sources
   - Ensuring no duplicate assessments were present
   - Assessment scoring and pairing
